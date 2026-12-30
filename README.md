@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/Animated%Kawaii%Bunny%Frames.gif" width="250px" alt="Coelhinho">
+  <img src="assets/coelhinho_roxo.gif" width="150px" alt="Coelhinho roxo">
 </p>
